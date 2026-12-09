@@ -5,6 +5,7 @@
   background: var(--bg-alt);
   border-radius: 28px;
   overflow: hidden;
+  min-width: 0;
 }
 
 .card:focus-visible {
@@ -37,6 +38,8 @@
 
 /* Screenshot: shown from its top-left corner, never cropped on the left */
 .card-media {
+  position: relative;
+  min-width: 0;
   margin: auto 2.25rem 0;
   aspect-ratio: 16 / 9;
   border-radius: 12px 12px 0 0;
@@ -52,8 +55,12 @@
 }
 
 .card-media img {
+  position: absolute;
+  inset: 0;
+  display: block;
   width: 100%;
   height: 100%;
+  max-width: 100%;
   object-fit: cover;
   object-position: left top;
 }
@@ -73,6 +80,7 @@
 }
 
 .card-media.is-phone img {
+  position: static;
   height: auto;
   object-fit: fill;
 }

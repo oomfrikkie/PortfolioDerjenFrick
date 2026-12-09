@@ -10,7 +10,7 @@
 
 .renders {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 1.25rem;
 }
 
@@ -57,7 +57,7 @@
 }
 
 @media (max-width: 860px) {
-  .renders { grid-template-columns: repeat(2, 1fr); }
+  .renders { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 
 @media (max-width: 420px) {

@@ -241,3 +241,7 @@ html:has(dialog[open]) {
     scroll-behavior: auto !important;
   }
 }
+
+/* Media never sizes its container */
+img, video, svg { max-width: 100%; height: auto; }
+html, body { overflow-x: clip; max-width: 100%; }
