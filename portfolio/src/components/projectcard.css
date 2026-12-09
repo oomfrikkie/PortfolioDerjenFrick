@@ -6,10 +6,37 @@
   border-radius: 28px;
   overflow: hidden;
   min-width: 0;
+  position: relative;
 }
 
-.card:focus-visible {
-  border-radius: 28px;
+.card-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem 1.25rem;
+}
+
+.card-more::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+}
+
+.card-more:focus-visible {
+  outline: none;
+}
+
+.card:has(.card-more:focus-visible) {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}
+
+/* External links sit above the stretched link */
+.card-ext {
+  position: relative;
+  z-index: 1;
+  padding: 0.35rem 0;
+  margin: -0.35rem 0;
 }
 
 .card-text {
@@ -87,7 +114,6 @@
 
 @media (max-width: 560px) {
   .card { border-radius: 22px; }
-  .card:focus-visible { border-radius: 22px; }
   .card-text { padding: 1.5rem 1.5rem 1.5rem; }
   .card-media { margin: auto 1.5rem 0; }
   .card-title { font-size: 1.45rem; }

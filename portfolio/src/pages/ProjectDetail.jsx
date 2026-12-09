@@ -58,10 +58,19 @@ export default function ProjectDetail() {
         <h1 className="detail-title">{project.title}</h1>
         <p className="detail-lede">{project.summary}</p>
 
-        {project.link && (
-          <a href={project.link} target="_blank" rel="noopener noreferrer" className="btn btn-primary">
-            {project.linkLabel || 'View project'}
-          </a>
+        {(project.live || project.repo) && (
+          <div className="detail-actions">
+            {project.live && (
+              <a href={project.live} target="_blank" rel="noopener noreferrer" className="btn btn-primary">
+                Visit live site ↗
+              </a>
+            )}
+            {project.repo && (
+              <a href={project.repo} target="_blank" rel="noopener noreferrer" className={project.live ? 'btn' : 'btn btn-primary'}>
+                View on GitHub ↗
+              </a>
+            )}
+          </div>
         )}
       </header>
 

@@ -45,8 +45,8 @@ Add an object to `src/data/projects.json`. The home page card and the detail pag
   "description": ["First paragraph.", "Second paragraph."],
   "highlights": ["Short point", "Another point"],
   "stack": ["NestJS", "PostgreSQL"],
-  "link": "https://github.com/...",
-  "linkLabel": "View on GitHub",
+  "live": "https://my-app.vercel.app",
+  "repo": "https://github.com/...",
   "cover": "/projects/my-project-cover.webp",
   "images": [
     { "src": "/projects/my-project-home.webp", "caption": "Home page", "width": 1920, "height": 1080 }
@@ -58,7 +58,7 @@ Add an object to `src/data/projects.json`. The home page card and the detail pag
 | --- | --- |
 | `type` | `personal`, `university` or `game`. A filter tab appears on its own once a type has a project. |
 | `stack` | Shown as "Built with" tags. Leave `[]` to hide. |
-| `link` | `null` hides the button. |
+| `live` / `repo` | Live site and GitHub links. `null` hides that button. |
 | `cover` | Card image, shown at 16:9 from its top-left corner. About 1100px wide is enough. |
 | `images` | First one is the big image on the detail page. `width`/`height` are the real pixel size of the file. |
 | `device` | Optional. `"mobile"` draws phone frames. Crop those images to the phone screen only, no bezel. |
@@ -68,7 +68,7 @@ Screenshots: capture just the page (no browser tabs or toolbars) and save as Web
 ### Game dev projects
 
 Same as above with `"type": "game"`. Put the engine in `stack` (`["Unity", "C#"]`) and use
-`link` for the itch.io page, a gameplay video or the repo.
+`live` for the itch.io page, a gameplay video or the repo.
 
 ## Add Blender renders
 

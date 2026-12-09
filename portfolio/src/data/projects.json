@@ -4,6 +4,8 @@
     "title": "HettieAI",
     "type": "university",
     "summary": "Dutch tutor app: a de/het model we trained, plus Gemini for spoken role-play.",
+    "live": null,
+    "repo": "https://github.com/oomfrikkie/AiElective",
     "description": [
       "HettieAI helps English speakers learn Dutch at A1 and A2 level. It has three parts: a de/het quiz, role-play conversations you can type or speak, and a chat with Hettie, a tutor who answers questions about learning Dutch.",
       "It uses two kinds of AI. The first is our own: five small neural networks (a bidirectional GRU in PyTorch) trained on about 30,600 Dutch nouns from Wiktionary. They vote on whether a word takes de or het from its spelling alone, and the quiz uses that to tell you whether a mistake follows a pattern or is one to memorise.",
@@ -24,8 +26,6 @@
       "React",
       "Docker"
     ],
-    "link": "https://github.com/oomfrikkie/AiElective",
-    "linkLabel": "View on GitHub",
     "cover": "/projects/hettie-cover.webp",
     "images": [
       {
@@ -53,6 +53,8 @@
     "title": "Ecommerce Website",
     "type": "personal",
     "summary": "Full-stack online store with a backend-driven cart, OAuth login and an AI assistant.",
+    "live": "https://ecommerce-website-vert-phi-10.vercel.app",
+    "repo": "https://github.com/oomfrikkie/EcommerceWebsite",
     "description": [
       "A mock ecommerce platform I built to get hands-on with full-stack development. It covers the basics you'd expect from an online store: products, a shopping cart and order handling.",
       "I kept the frontend thin and let the backend do the heavy lifting, so product management and the cart logic all live server-side. I also added OAuth login to understand how real-world auth flows work, plus a small AI chatbot that helps users find products."
@@ -63,8 +65,6 @@
       "AI chatbot for product search"
     ],
     "stack": [],
-    "link": "https://github.com/oomfrikkie/EcommerceWebsite",
-    "linkLabel": "View on GitHub",
     "cover": "/projects/ecommerce-cover.webp",
     "images": [
       {
@@ -92,6 +92,8 @@
     "title": "Vault",
     "type": "personal",
     "summary": "Budgeting app to set a monthly budget, log expenses and see where the money goes.",
+    "live": "https://budget-web-app-iota.vercel.app",
+    "repo": "https://github.com/oomfrikkie/BudgetWebApp",
     "description": [
       "A personal budgeting app built to take control of your finances. You set up a monthly budget, track expenses as they happen, and get a clear picture of where your money is going.",
       "The goal was to make budgeting feel less like a chore, so the focus was on a clean interface and data that's easy to read at a glance."
@@ -102,8 +104,6 @@
       "At-a-glance spending overview"
     ],
     "stack": [],
-    "link": null,
-    "linkLabel": null,
     "cover": "/projects/vault-cover.webp",
     "images": [
       {
@@ -131,6 +131,8 @@
     "title": "Task App",
     "type": "personal",
     "summary": "React Native task manager with its own backend, built to learn mobile development.",
+    "live": null,
+    "repo": "https://github.com/oomfrikkie/task-app",
     "description": [
       "A task manager I built as part of my Personal Development Plan to get into mobile development. I went with React Native so I could learn how a mobile app connects to a backend.",
       "You can add tasks, mark them done, and view your week at a glance. Everything is persisted server-side, so tasks survive between sessions and devices."
@@ -143,8 +145,6 @@
     "stack": [
       "React Native"
     ],
-    "link": "https://github.com/oomfrikkie/task-app",
-    "linkLabel": "View on GitHub",
     "device": "mobile",
     "cover": "/projects/task-app-cover.webp",
     "images": [
@@ -173,6 +173,8 @@
     "title": "Smart Time Registration",
     "type": "university",
     "summary": "Turns an Outlook calendar into logged project hours, with no manual entry.",
+    "live": null,
+    "repo": "https://github.com/oomfrikkie/SmartTimeRegistration",
     "description": [
       "A time-tracking tool that takes the hassle out of logging hours. Instead of entering everything manually, you import your Outlook calendar and the app links meetings and events to the right projects.",
       "We integrated Microsoft authentication so organisations can roll it out securely. The idea came from seeing how much time people waste just tracking their time. Built with a team at university."
@@ -184,8 +186,6 @@
       "Admin project overview"
     ],
     "stack": [],
-    "link": "https://github.com/oomfrikkie/SmartTimeRegistration",
-    "linkLabel": "View on GitHub",
     "cover": "/projects/str-cover.webp",
     "images": [
       {
@@ -213,6 +213,8 @@
     "title": "StreamFlix",
     "type": "university",
     "summary": "Backend for a streaming platform: accounts, auth, watchlists and a REST API.",
+    "live": null,
+    "repo": "https://github.com/oomfrikkie/StreamSyncAPI",
     "description": [
       "A Netflix-style streaming platform built to dig into backend development. It handles user accounts, lets users build a watchlist, and serves content through a proper API.",
       "I wanted to understand how streaming services work behind the scenes: authentication, managing user data, and keeping track of what people want to watch. The backend was the main focus."
@@ -223,8 +225,6 @@
       "REST API design"
     ],
     "stack": [],
-    "link": "https://github.com/oomfrikkie/StreamSyncAPI",
-    "linkLabel": "View on GitHub",
     "cover": "/projects/streamflix-cover.webp",
     "images": [
       {
@@ -240,6 +240,8 @@
     "title": "Bin There, Done That",
     "type": "university",
     "summary": "Teaches kids to recycle with sorting mini-games and an AI waste identifier.",
+    "live": "https://binthere-donethat.vercel.app",
+    "repo": "https://github.com/oomfrikkie/BinThereGame",
     "description": [
       "An educational web app that teaches kids about recycling through mini-games. We wanted waste separation to actually be fun, so players sort trash into the right bins in a set of interactive games.",
       "There's also an AI feature that identifies what type of waste an item is. Simple, colourful, and built so the lesson sticks. A group project focused on making sustainability education more engaging."
@@ -250,8 +252,6 @@
       "Live and deployed"
     ],
     "stack": [],
-    "link": "https://binthere-donethat.vercel.app/",
-    "linkLabel": "Visit live site",
     "cover": "/projects/bin-there-cover.webp",
     "images": [
       {
@@ -279,6 +279,8 @@
     "title": "NHL Stenden Explorer",
     "type": "university",
     "summary": "Virtual tour of the Emmen campus with 360° photos we shot ourselves.",
+    "live": null,
+    "repo": "https://github.com/KyanJeuring/NHLStendenExplorer",
     "description": [
       "A virtual campus tour for NHL Stenden's Emmen campus, so students, staff, parents and visitors can explore it without being there.",
       "The core is a 360° photo viewer: we walked the campus with a 360 camera and integrated the shots so you can look around as if you're standing there. An FAQ section covers what people usually want to know about the facilities. Built with a team."
@@ -289,8 +291,6 @@
       "Visitor FAQ"
     ],
     "stack": [],
-    "link": "https://github.com/KyanJeuring/NHLStendenExplorer",
-    "linkLabel": "View on GitHub",
     "cover": "/projects/nhl-cover.webp",
     "images": [
       {
@@ -318,6 +318,8 @@
     "title": "SSM Product Passport",
     "type": "university",
     "summary": "A digital passport that follows a product through the supply chain.",
+    "live": null,
+    "repo": "https://github.com/oomfrikkie/productpassportresit",
     "description": [
       "A product tracking system built for a university group project. The idea is a 'passport' for products: a digital record that follows an item through the supply chain.",
       "You can see where a product came from, check its sustainability credentials, and trace where it's been. We used UNS-inspired data principles to keep everything structured and traceable, so manufacturers, suppliers and customers can all verify details from one place."
@@ -328,8 +330,6 @@
       "UNS-inspired data model"
     ],
     "stack": [],
-    "link": "https://github.com/oomfrikkie/productpassportresit",
-    "linkLabel": "View on GitHub",
     "cover": "/projects/ssm-cover.webp",
     "images": [
       {
