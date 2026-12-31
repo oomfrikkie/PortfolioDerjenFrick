@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom'
-import PROJECT_TYPES from '../data/projectTypes'
+import { typeLabel } from '../data/projectTypes'
 import './projectcard.css'
 
 export default function ProjectCard({ project }) {
@@ -9,7 +9,7 @@ export default function ProjectCard({ project }) {
     <li>
       <article className="card">
         <div className="card-text">
-          <p className="label">{PROJECT_TYPES[project.type]?.card}</p>
+          <p className="label">{typeLabel(project, 'card')}</p>
           <h3 className="card-title">{project.title}</h3>
           <p className="card-summary">{project.summary}</p>
           <div className="card-links">

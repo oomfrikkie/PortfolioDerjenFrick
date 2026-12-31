@@ -1,7 +1,7 @@
 import { useState } from 'react'
 import { Link, useParams } from 'react-router-dom'
 import projects from '../data/projects.json'
-import PROJECT_TYPES from '../data/projectTypes'
+import { typeLabel } from '../data/projectTypes'
 import useDocumentTitle from '../hooks/useDocumentTitle'
 import Lightbox from '../components/Lightbox'
 import NotFound from './NotFound'
@@ -54,7 +54,7 @@ export default function ProjectDetail() {
       <Link to="/#projects" className="detail-back">‹ All projects</Link>
 
       <header className="detail-head enter">
-        <p className="label">{PROJECT_TYPES[project.type]?.detail}</p>
+        <p className="label">{typeLabel(project, 'detail')}</p>
         <h1 className="detail-title">{project.title}</h1>
         <p className="detail-lede">{project.summary}</p>
 
